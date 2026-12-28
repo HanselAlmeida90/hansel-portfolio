@@ -408,8 +408,8 @@ document.querySelector('#app').innerHTML = `
             25–40+ incidents per day in an L2 support role.
           </p>
           <p>
-            Outside IT operations, I enjoy web development and building
-            practical digital products that solve real-world problems.
+"Outside of my regular IT work, I enjoy exploring web development as a hobby and building small digital projects that solve real-world problems. It's something I genuinely enjoy learning and experimenting with in my free time."
+
           </p>
           <a href="#contact" class="text-link">LET'S CONNECT ↗</a>
         </div>
