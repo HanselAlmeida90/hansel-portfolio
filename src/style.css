@@ -148,7 +148,7 @@ button {
 .visual-coordinate,
 .hero-index {
   font-family: 'DM Mono', monospace;
-  font-size: 10px;
+  font-size: 14px;
   letter-spacing: 1.5px;
 }
 
@@ -322,7 +322,7 @@ button {
   color: #666b5c;
 }
 
-.ticker {
+ .ticker {
   overflow: hidden;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
@@ -332,7 +332,7 @@ button {
   letter-spacing: 2px;
 }
 
-.ticker-track {
+/*.ticker-track {
   width: max-content;
   display: flex;
   align-items: center;
@@ -342,7 +342,38 @@ button {
 
 .ticker-track span:nth-child(even) {
   color: #f0f0e7;
+} */
+
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  animation: ticker 60s linear infinite;
 }
+
+.ticker-content {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  padding-right: 38px;
+  flex-shrink: 0;
+}
+
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes ticker {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 
 .section-heading {
   display: flex;

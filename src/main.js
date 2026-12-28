@@ -25,7 +25,7 @@ const projects = [
     tech: 'Web Development · UI Design',
     status: 'PROJECT',
     color: 'purple',
-    link: '#'
+    link: 'https://urban-treks-website.vercel.app/'
   },
   {
     number: '03',
@@ -35,7 +35,7 @@ const projects = [
     tech: 'HTML · CSS · JavaScript',
     status: 'CONCEPT',
     color: 'orange',
-    link: '#'
+    link: 'https://desi-chai-theka-website.vercel.app/'
   },
   {
     number: '04',
@@ -180,7 +180,8 @@ const experience = [
 const certifications = [
   'AWS Certified Solutions Architect – Associate',
   'IT Glue Certified Specialist',
-  'Autotask PSA & Datto RMM Expert Certification'
+  'Autotask PSA & Datto RMM Expert Certification',
+  'Previleged Access Management (PAM) Implementation & Administration',
 ]
 
 const education = [
@@ -273,7 +274,7 @@ document.querySelector('#app').innerHTML = `
   <div class="noise"></div>
 
   <header class="navbar">
-    <a href="#home" class="logo">H<span>.</span></a>
+    <a href="#home" class="logo">H<span>A</span></a>
 
     <nav class="nav-links" id="navLinks">
       <a href="#about">ABOUT</a>
@@ -336,7 +337,7 @@ document.querySelector('#app').innerHTML = `
         <div class="visual-circle circle-two"></div>
 
         <div class="visual-core">
-          <span>H.</span>
+          <span>HA</span>
         </div>
 
         <div class="visual-label label-top">
@@ -355,18 +356,27 @@ document.querySelector('#app').innerHTML = `
       <div class="hero-index">01 — INTRODUCTION</div>
     </section>
 
-    <div class="ticker">
-      <div class="ticker-track">
-        <span>WINDOWS SERVER</span> ✳
-        <span>ACTIVE DIRECTORY</span> ✳
-        <span>NETWORKING</span> ✳
-        <span>IT INFRASTRUCTURE</span> ✳
-        <span>AWS</span> ✳
-        <span>PRIVILEGED ACCESS</span> ✳
-        <span>WINDOWS SERVER</span> ✳
-        <span>ACTIVE DIRECTORY</span> ✳
-      </div>
+<div class="ticker">
+  <div class="ticker-track">
+    <div class="ticker-content">
+      <span>WINDOWS SERVER</span> ✳
+      <span>ACTIVE DIRECTORY</span> ✳
+      <span>NETWORKING</span> ✳
+      <span>IT INFRASTRUCTURE</span> ✳
+      <span>AWS</span> ✳
+      <span>PRIVILEGED ACCESS</span> ✳
     </div>
+
+    <div class="ticker-content" aria-hidden="true">
+      <span>WINDOWS SERVER</span> ✳
+      <span>ACTIVE DIRECTORY</span> ✳
+      <span>NETWORKING</span> ✳
+      <span>IT INFRASTRUCTURE</span> ✳
+      <span>AWS</span> ✳
+      <span>PRIVILEGED ACCESS</span> ✳
+    </div>
+  </div>
+</div>
 
     <section class="section about-section" id="about">
       <div class="section-heading">
